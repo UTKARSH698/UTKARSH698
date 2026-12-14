@@ -13,7 +13,7 @@
 
 ---
 
-I build **distributed systems and cloud infrastructure on AWS** — serverless pipelines, event-driven platforms, security automation, and observability stacks. I start from correctness properties and failure modes, not features: I've formally verified IAM invariants with an SMT solver, load-tested SAGA orchestration past **1,100 req/min**, and had **30 pull requests merged** into upstream projects including Prowler, moto, OpenTelemetry, checkov, and aws-cdk-cli.
+I build **distributed systems and cloud infrastructure on AWS** — serverless pipelines, event-driven platforms, security automation, and observability stacks. I start from correctness properties and failure modes, not features: I've formally verified IAM invariants with an SMT solver, load-tested SAGA orchestration past **1,100 req/min**, and had **32 pull requests merged** into upstream projects including Prowler, moto, OpenTelemetry, checkov, and aws-cdk-cli.
 
 The gap between a working demo and a production system lives almost entirely in what you've thought through before writing code — CAP tradeoffs, failure scenarios, blast radius. I document those decisions explicitly, in every repo.
 
