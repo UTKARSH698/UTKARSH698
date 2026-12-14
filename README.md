@@ -37,7 +37,7 @@ Open to **remote Cloud / Platform / DevOps / Security Automation** roles; applyi
 
 ## Open Source & Research
 
-**[30 merged](https://github.com/search?q=is%3Apr+author%3Autkarsh698+is%3Amerged&type=pullrequests)** into upstream projects, **7 in review** — across AWS tooling, cloud-security scanners, and observability. Selected below; [full list](https://github.com/search?q=is%3Apr+author%3Autkarsh698&type=pullrequests).
+**[32 merged](https://github.com/search?q=is%3Apr+author%3Autkarsh698+is%3Amerged&type=pullrequests)** into upstream projects, **7 in review** — across AWS tooling, cloud-security scanners, and observability. Selected below; [full list](https://github.com/search?q=is%3Apr+author%3Autkarsh698&type=pullrequests).
 
 | Project | Contribution | PR |
 |---------|-------------|-----|
@@ -61,6 +61,8 @@ Open to **remote Cloud / Platform / DevOps / Security Automation** roles; applyi
 | **Climate-Vision/ClimateVision** | Carbon analytics API + ONNX Runtime inference with PyTorch fallback | [#124](https://github.com/Climate-Vision/ClimateVision/pull/124), [#126](https://github.com/Climate-Vision/ClimateVision/pull/126) ✅ |
 | **open-telemetry/…-python-contrib** | Logging: don't unlink log-record factories chained after ours | [#4905](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/4905) ✅ |
 | **prowler-cloud/prowler** | New `backup_vaults_lock_enabled` check | [#12249](https://github.com/prowler-cloud/prowler/pull/12249) ✅ |
+| **nats-io/nats.py** | Expose the disconnect cause to `disconnected_cb` while reconnecting | [#1100](https://github.com/nats-io/nats.py/pull/1100) ✅ |
+| **brekkylab/backlot** | S3 `Range` header parsing matched to behaviour measured on Amazon S3 | [#1709](https://github.com/brekkylab/backlot/pull/1709) ✅ |
 | **bridgecrewio/checkov** | Accept `aws:kms:dsse` as valid S3 server-side encryption | [#7634](https://github.com/bridgecrewio/checkov/pull/7634) 🔵 |
 
 <sub>✅ merged · 🔵 in review</sub>
