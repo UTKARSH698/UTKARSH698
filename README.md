@@ -5,9 +5,9 @@
 ### Cloud · Platform · DevOps · Security Automation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-utkarsh698.github.io-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://utkarsh698.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-utkarsh--batham-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-batham-531913247)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-utkarsh--batham-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-batham)
 [![Email](https://img.shields.io/badge/Email-contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:udaydeepak1928@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Remote%20Cloud%20%2F%20Platform%20%2F%20DevOps-brightgreen?style=flat-square)](https://www.linkedin.com/in/utkarsh-batham-531913247)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Remote%20Cloud%20%2F%20Platform%20%2F%20DevOps-brightgreen?style=flat-square)](https://www.linkedin.com/in/utkarsh-batham)
 
 </div>
 
