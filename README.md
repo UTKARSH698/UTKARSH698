@@ -13,7 +13,7 @@
 
 ---
 
-I build **distributed systems and cloud infrastructure on AWS** — serverless pipelines, event-driven platforms, security automation, and observability stacks. I start from correctness properties and failure modes, not features: I've formally verified IAM invariants with an SMT solver, load-tested SAGA orchestration past **1,100 req/min**, and had **32 pull requests merged** into upstream projects including Prowler, moto, OpenTelemetry, checkov, and aws-cdk-cli.
+I build **distributed systems and cloud infrastructure on AWS** — serverless pipelines, event-driven platforms, security automation, and observability stacks. I start from correctness properties and failure modes, not features: I've formally verified IAM invariants with an SMT solver, load-tested SAGA orchestration past **1,100 req/min**, and had **33 pull requests merged** into upstream projects including Prowler, moto, OpenTelemetry, checkov, and aws-cdk-cli.
 
 The gap between a working demo and a production system lives almost entirely in what you've thought through before writing code — CAP tradeoffs, failure scenarios, blast radius. I document those decisions explicitly, in every repo.
 
@@ -37,7 +37,7 @@ Open to **remote Cloud / Platform / DevOps / Security Automation** roles; applyi
 
 ## Open Source & Research
 
-**[32 merged](https://github.com/search?q=is%3Apr+author%3Autkarsh698+is%3Amerged&type=pullrequests)** into upstream projects, **7 in review** — across AWS tooling, cloud-security scanners, and observability. Selected below; [full list](https://github.com/search?q=is%3Apr+author%3Autkarsh698&type=pullrequests).
+**[33 merged](https://github.com/search?q=is%3Apr+author%3Autkarsh698+is%3Amerged&type=pullrequests)** into upstream projects, **6 in review** — across AWS tooling, cloud-security scanners, and observability. Selected below; [full list](https://github.com/search?q=is%3Apr+author%3Autkarsh698&type=pullrequests).
 
 | Project | Contribution | PR |
 |---------|-------------|-----|
@@ -63,6 +63,7 @@ Open to **remote Cloud / Platform / DevOps / Security Automation** roles; applyi
 | **prowler-cloud/prowler** | New `backup_vaults_lock_enabled` check | [#12249](https://github.com/prowler-cloud/prowler/pull/12249) ✅ |
 | **nats-io/nats.py** | Expose the disconnect cause to `disconnected_cb` while reconnecting | [#1100](https://github.com/nats-io/nats.py/pull/1100) ✅ |
 | **brekkylab/backlot** | S3 `Range` header parsing matched to behaviour measured on Amazon S3 | [#1709](https://github.com/brekkylab/backlot/pull/1709) ✅ |
+| **brekkylab/backlot** | GitHub issue search: negated `label:`/`author:`/`state:`/`is:merged` qualifiers answer as the real API does | [#1879](https://github.com/brekkylab/backlot/pull/1879) ✅ |
 | **bridgecrewio/checkov** | Accept `aws:kms:dsse` as valid S3 server-side encryption | [#7634](https://github.com/bridgecrewio/checkov/pull/7634) 🔵 |
 
 <sub>✅ merged · 🔵 in review</sub>
